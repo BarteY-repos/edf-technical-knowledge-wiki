@@ -1,13 +1,25 @@
-# EDF Technical Knowledge Wiki — beta RC3 shader-reconciliation release notes
+# EDF Technical Knowledge Wiki — beta RC4 named-map-shader and AO native-resource release notes
 
 **Update date:** 28 November 2026. **Target:** public GitHub Pages site on `main`.
+
+## RC4: recovered Tree/Field_Basic Deferred equations and EDF.dll AO compute inventory
+
+- Corrected RC3's erroneous open-gap assertion. Both user-supplied Blender MDB add-on archives, `1.9.4.0015` and `1.9.4.0040`, contain byte-identical source-extracted EDF6 pixel-output DAGs for the **named** `SND_MAP_TREE` (173 nodes) and `SND_MAP_FIELD_BASIC` (152 nodes) `Deferred_0_4` programs. Recorded the family-specific albedo, specular, roughness, metallic and normal expressions, with the extracted graph's provenance and its runtime limitations.
+- Corrected the over-broad statement that `b+f*(1−b)` excludes map shaders: **`SND_MAP_TREE` has the reflectance/falloff whitening equation**, independently of previously demonstrated mech/character programs. It is still **not** the FMB `MAP_FIELD_RENDER*` terrain shader. Field_Basic instead uses dirt UV1, dirt alpha, brightness-dependent weight and specular/roughness attenuation.
+- Distinguished **MDB Tree** from ktaro's native **procedural tree billboard** shader (`181774880`) and **grass** shader (`181779070`, shadow `18177CC90`). The billboard has a separate 0.8 alpha cutout; the screen-pixel thinning evidence belongs to grass. Earlier source knowledge was already present in specialist articles but obscured by the RC3 crosswalk.
+- Re-read seven native AO-related DXBC containers from the original archived EDF6 `EDF.dll` (SHA-256 `0d5092393a1b9d8f1b75b0c93d8a8f65615a36a92c46e40349c2b66c733d0916`): `1FEBAB0` linear depth, `1FE57E0` / `1FE7060` Alchemy AO, `1FE8A40` / `1FE9F40` AO blurs, `1FEB450` AO composite, and `1FEC0C0` output utility. All seven are created in native factory `1178250`. Documented their RDEF input/output register bindings and constant-buffer names. This recovers actual shader resource contracts, **not** numerical blur kernels, CPU dispatch order, frame resource aliases, or final `g_ambient_occlusion t9` wiring.
+- Superseded RC3 language in the shader landing page, native MDB guide, cross-generation reflection notes, pipeline audit and release checklist. No original shader bytes or external source archives are redistributed on the public wiki.
+
+---
+
+## Previous RC3 release
 
 ## RC3: definitive FieldRender normal correction and shader-source discoverability
 
 - Corrected the FieldRender packed normal to **`X = 2*(R*A−0.5)`, `Y = 1−2G`** in the terrain, pipeline, MDB, DDS, Knowledge Hub summary and Water comparison. This resolves the older R×B interpretation using the original September R4 DXBC operand `SAMPLE r[3].xyz, r[3].xywx, t[1].xywz, s[1]` (SHEX dword 519) and the 24 November master reconciliation (§100/§195). It is an **exact static source conclusion**; actual frame-bound textures, target layouts and final pixel parity remain separately unverified.
 - Reconciled ktaro's 25 November Knowledge Hub material-family shader analysis with EDFModelUtility / Blender MDB material inventories and R18 hash-pinned shader research. Linked the **map BRDF specular equation**, scoped `snd_Map_Simple_Clip` `specular_pow` roughness mapping, **forward `light_smooth`**, BRDF/legacy dirt and LOD formulas, parallax, window, FarMap, foliage and Water from a central shader-family matrix.
-- Made the already-researched **eleven `_sun` fields, cloud-mask visibility, vertical-FOV disk/halo sizing, sky-cube X orientation and AO compositor `t9` input** easy to find from the shader overview. The full screen-space AO producer/blur/binding and exact `snd_Map_Tree`/`snd_Map_Field_Basic` pixel variants remain openly bounded gaps.
-- Recorded that `b+f*(1−b)` is demonstrated for **specific mech/character variants**, **not** for general map rendering. The fixed FieldRender material ABI must not inherit unrelated MDB `specular_pow` or `light_smooth`.
+- Made the already-researched **eleven `_sun` fields, cloud-mask visibility, vertical-FOV disk/halo sizing, sky-cube X orientation and AO compositor `t9` input** easy to find from the shader overview. **Superseded by RC4:** exact named `snd_Map_Tree`/`snd_Map_Field_Basic` Deferred graphs existed in the supplied Blender archives; AO compute RDEF resource contracts were also recoverable from the archived `EDF.dll`.
+- Originally recorded the overly broad exclusion of map shaders from <code>b+f*(1−b)</code>. **Corrected in RC4:** named `SND_MAP_TREE` also uses this structure. The fixed FieldRender terrain ABI still must not inherit unrelated MDB <code>specular_pow</code> or <code>light_smooth</code>.
 - Kept original historical source statements identifiable as **superseded** rather than deleting the evidence trail. No new runtime screenshot equality or 156-family pixel-by-pixel proof is claimed.
 
 The corrections are editorial/source-backed and do not alter native game files, converters, shader binaries or the site's article URLs. The static verification results are recorded in `BETA_SMOKE_CHECKLIST.md`.

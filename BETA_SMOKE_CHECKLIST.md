@@ -1,6 +1,19 @@
-# Beta RC3 — shader-reconciliation verification (28 November 2026)
+# Beta RC4 — named map shader and AO resource verification (28 November 2026)
 
-**Publication authorization:** the project owner explicitly requested repair and a new public wiki release on 28 November 2026. The previous RC2 local-only/NO-GO wording below is retained as historical review evidence, not the current owner decision.
+**Publication authorization:** the project owner explicitly requested repair and a new public wiki release on 28 November 2026. RC4 is the follow-up evidence correction after the RC3 public release. Historical RC2 local-only/NO-GO wording below remains an audit record, not the current owner decision.
+
+| RC4 check | Status | Recorded scope |
+| --- | --- | --- |
+| Blender named shader graphs | PASS (static) | Identical <code>shader_gbuffer.json.gz</code> SHA-256 across add-on 0015/0040; EDF6 Tree 173 and Field_Basic 152 DAG nodes; output roots checked against reconstructed equations |
+| Native AO shader availability | PASS (native static) | Exact archived EDF.dll SHA-256; seven DXBC containers, RDEF resource registers and user constant-buffer fields manually decoded; common constructor xrefs identified |
+| Tree/FieldRender/grass separation | PASS (editorial) | MDB Tree and Field_Basic graphs distinct from FMB FieldRender, procedural tree billboard and grass dither |
+| AO dispatch, screen t9 alias and blur arithmetic | **Open** | RDEF has no frame resource aliases or CPU dispatch trace; no game-frame AO difference capture |
+| Search and local links | PASS (local static) | 598 HTML; 595 search/catalog IDs; 14,210 local links and 8,205 fragments; RC4 article anchors verified |
+| Live GitHub Pages build and desktop browser | Separate deployment verification | Local static validation is not a live deployment check; check the public URL after release |
+
+---
+
+## Historical RC3 verification
 
 | RC3 check | Status | Recorded scope |
 | --- | --- | --- |
@@ -11,7 +24,7 @@
 | JavaScript and patch integrity | PASS | `node --check assets/site.js`, `git diff --check` |
 | Release hashes | PASS after current regeneration | `sha256sum -c SHA256SUMS.txt` |
 | Real desktop/browser comparison to EDF6 pixels | **Not established by static release** | Do not represent shader source parity as an in-game screenshot comparison |
-| Full runtime AO producer and named Tree/Field_Basic shader programs | **Research open** | Exact variant identification, producer-to-t9 pass trace and frame-bound SRV/RTV captures still required |
+| Full runtime AO producer and named Tree/Field_Basic shader programs | **Superseded in RC4** | Named Deferred output graphs and AO shader RDEF recovered; runtime pass dispatch, AO kernels and frame-bound SRV/RTV captures remain open |
 
 The RC3 technical correction is ready for source-controlled release; the final public deployment and live URL/commit must be verified separately. Historical RC2 acceptance notes follow.
 
