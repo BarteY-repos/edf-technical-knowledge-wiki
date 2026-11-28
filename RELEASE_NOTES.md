@@ -1,4 +1,20 @@
-# EDF Technical Knowledge Wiki — beta RC2 release notes
+# EDF Technical Knowledge Wiki — beta RC3 shader-reconciliation release notes
+
+**Update date:** 28 November 2026. **Target:** public GitHub Pages site on `main`.
+
+## RC3: definitive FieldRender normal correction and shader-source discoverability
+
+- Corrected the FieldRender packed normal to **`X = 2*(R*A−0.5)`, `Y = 1−2G`** in the terrain, pipeline, MDB, DDS, Knowledge Hub summary and Water comparison. This resolves the older R×B interpretation using the original September R4 DXBC operand `SAMPLE r[3].xyz, r[3].xywx, t[1].xywz, s[1]` (SHEX dword 519) and the 24 November master reconciliation (§100/§195). It is an **exact static source conclusion**; actual frame-bound textures, target layouts and final pixel parity remain separately unverified.
+- Reconciled ktaro's 25 November Knowledge Hub material-family shader analysis with EDFModelUtility / Blender MDB material inventories and R18 hash-pinned shader research. Linked the **map BRDF specular equation**, scoped `snd_Map_Simple_Clip` `specular_pow` roughness mapping, **forward `light_smooth`**, BRDF/legacy dirt and LOD formulas, parallax, window, FarMap, foliage and Water from a central shader-family matrix.
+- Made the already-researched **eleven `_sun` fields, cloud-mask visibility, vertical-FOV disk/halo sizing, sky-cube X orientation and AO compositor `t9` input** easy to find from the shader overview. The full screen-space AO producer/blur/binding and exact `snd_Map_Tree`/`snd_Map_Field_Basic` pixel variants remain openly bounded gaps.
+- Recorded that `b+f*(1−b)` is demonstrated for **specific mech/character variants**, **not** for general map rendering. The fixed FieldRender material ABI must not inherit unrelated MDB `specular_pow` or `light_smooth`.
+- Kept original historical source statements identifiable as **superseded** rather than deleting the evidence trail. No new runtime screenshot equality or 156-family pixel-by-pixel proof is claimed.
+
+The corrections are editorial/source-backed and do not alter native game files, converters, shader binaries or the site's article URLs. The static verification results are recorded in `BETA_SMOKE_CHECKLIST.md`.
+
+---
+
+## Previous RC2 reconciliation
 
 **Candidate date:** 28 November 2026
 

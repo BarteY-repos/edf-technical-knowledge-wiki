@@ -109,7 +109,7 @@ HD *.dds  -&gt; HD-TEXTURE
 y = 2*G - 1
 z = sqrt(max(1e-5, 1-x*x-y*y))
 </code></pre>
-<p><code>normal_amount</code> scales XY before basis transformation, and the retained compositor research gives stored logical-normal magnitude a lighting role. FieldRender terrain is a known exception with a different <code>R*B</code> / signed-G decode. Do not use one normal decoder globally.</p>
+<p><code>normal_amount</code> scales XY before basis transformation, and the retained compositor research gives stored logical-normal magnitude a lighting role. Native FieldRender terrain also uses <code>R*A</code> for X but its G/Y sign is reversed (<code>1−2G</code>), with separate projection and basis rules. Earlier <code>R*B</code> references misread a sampled register swizzle as a texture channel; the correct R4 operand is <code>t[1].xywz</code>. Do not use one complete normal decoder globally.</p>
 <h2 id="metallic-roughness-packing">Metallic / roughness packing</h2>
 <p>For the known Common/BRDF-style guide contract:</p>
 <ul>

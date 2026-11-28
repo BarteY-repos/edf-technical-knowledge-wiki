@@ -1,4 +1,23 @@
-# Beta RC2 — final acceptance checklist
+# Beta RC3 — shader-reconciliation verification (28 November 2026)
+
+**Publication authorization:** the project owner explicitly requested repair and a new public wiki release on 28 November 2026. The previous RC2 local-only/NO-GO wording below is retained as historical review evidence, not the current owner decision.
+
+| RC3 check | Status | Recorded scope |
+| --- | --- | --- |
+| FieldRender swizzle | PASS (static) | Original R4 `SAMPLE ... t[1].xywz` confirms R×A; R×B editorial conflict marked superseded |
+| Per-family shader provenance | PASS (editorial) | Cross-linked ktaro/Knowledge Hub, R4/R6, hash-pinned R18 and native MDB/EDFModelUtility; open runtime gaps identified |
+| Site documents/links | PASS (static) | 598 HTML; 595 search/catalog records; 14,200 local references including 8,195 fragments, no broken targets |
+| Shader search text | PASS | Ten affected article entries regenerated and checked for R×A, `_sun`, AO, `specular_pow`, dirt |
+| JavaScript and patch integrity | PASS | `node --check assets/site.js`, `git diff --check` |
+| Release hashes | PASS after current regeneration | `sha256sum -c SHA256SUMS.txt` |
+| Real desktop/browser comparison to EDF6 pixels | **Not established by static release** | Do not represent shader source parity as an in-game screenshot comparison |
+| Full runtime AO producer and named Tree/Field_Basic shader programs | **Research open** | Exact variant identification, producer-to-t9 pass trace and frame-bound SRV/RTV captures still required |
+
+The RC3 technical correction is ready for source-controlled release; the final public deployment and live URL/commit must be verified separately. Historical RC2 acceptance notes follow.
+
+---
+
+## Historical RC2 prepublication checklist
 
 **Candidate:** 28 November 2026; local review branch only.
 

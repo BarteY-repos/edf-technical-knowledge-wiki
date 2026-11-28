@@ -41,7 +41,7 @@ y *= normal_amount;
 // then normalize for the relevant material path.
 </code></pre>
 <p>A conventional RGB or RG normal-map import can therefore be visibly wrong. <code>normal_amount=0</code> disables the tangent-plane perturbation; values greater than one exaggerate it and negative values reverse its X/Y direction. The convention is supported by the supplied rendering description and corroborated in the analyzed Water shader, but <strong>not every EDF shader family has been proven to use it</strong>.</p>
-<p><strong>FieldRender exception:</strong> the studied terrain normal path reconstructs X from <code>R×B</code>, and Y has an inverted sign; see <a href="maps-%26-navigation-fieldrender-texture-arrays-and-local-slot-transport.html">FieldRender textures and normals</a>. Do not reuse the MDB decoder blindly for terrain.</p>
+<p><strong>FieldRender exception (corrected):</strong> the native terrain normal path reconstructs X from <code>R×A</code> like the studied Common/Water paths, but <strong>Y has the inverted sign</strong> (<code>1−2G</code> rather than <code>2G−1</code>); the projected terrain basis and resources also differ. The previous R×B reading was a resource-swizzle error (<code>t[1].xywz</code> in the R4 DXBC). See <a href="maps-%26-navigation-fieldrender-texture-arrays-and-local-slot-transport.html">FieldRender textures and normals</a>. Do not reuse the complete MDB normal decoder blindly for terrain.</p>
 <h2 id="color-change-masks">Color-change masks</h2>
 <p>For two-channel <code>param_cm0_cm1</code>, the supplied rendering description uses <strong>sequential interpolation</strong>, not one combined tint multiply:</p>
 <pre><code class="language-hlsl">float3 c = lerp(diffuse, change_color0, colorMask.r);
