@@ -1,6 +1,15 @@
-# EDF Technical Knowledge Wiki — beta RC4 named-map-shader and AO native-resource release notes
+# EDF Technical Knowledge Wiki — beta RC5 extended EDF6 shader source and AO execution-shape notes
 
 **Update date:** 28 November 2026. **Target:** public GitHub Pages site on `main`.
+
+## RC5: deeper cross-source shader/MAE/AO audit (28 November 2026)
+
+- Audited all 169 EDF6 shader names in the supplied Blender pixel-expression catalog: 133 Deferred graphs, 43 Forward graphs, 10 with both; 64 map-family names. Added a complete 64-row stage and fixed sampler/UV census to the native MDB shader guide. This is named shader-program metadata, not a runtime permutation count.
+- Recovered the previously omitted third legacy field program, `SND_MAP_FIELD_PARALLAX` (186 Deferred DAG nodes). Independently reconciled its single height-dependent UV displacement, original dirt UV1 and packed height texture with Ktaro's `material.hlsli` source. Clarified that it is not FMB FieldRender.
+- Calculated all reachable Deferred pixel-output dependencies for Tree, Field_Basic, Field_Parallax and map-object AO variants. Confirmed that `light_smooth` is unused by the three named Deferred graphs; Tree's declared `metallic` is likewise not used. Verified `SND_MAP_OBJECT_NOAO_LIGHT` still samples `param_occlusion` in its normal output; a shader-name substring alone does not specify the final AO behavior.
+- Re-parsed the original `EDF.dll` compute shader token streams: all seven AO programs are valid `cs_5_0` DXBC with declared workgroups `8×8` (depth/composite/utility), `128×1`/`1×128` (Alchemy), and `136×1`/`1×136` (blurs). Orientation and two-pass order are inferences, not measured CPU dispatches; blur sampling math and `t9` resource alias remain open.
+- Reconciled `_sun[5]` across two independent codebases: the Blender MAE reader gives it the flat key `SunMaskTexture` / `mask_texture`, while Ktaro's sky shader recreation does not sample it, instead reading cubemap alpha for cloud masking. Named field identity is now documented without claiming native runtime texture use.
+- Expanded source/evidence and unresolved-path notes in the central pipeline article and the Shaders documentation entry. RC4's FieldRender R×A and Tree whitening corrections remain in force. No new in-game capture, GPU parity claim or published third-party source code.
 
 ## RC4: recovered Tree/Field_Basic Deferred equations and EDF.dll AO compute inventory
 

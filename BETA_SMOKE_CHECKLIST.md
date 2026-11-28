@@ -1,6 +1,14 @@
-# Beta RC4 — named map shader and AO resource verification (28 November 2026)
+# Beta RC5 — extended named shader and AO workgroup verification (28 November 2026)
 
 **Publication authorization:** the project owner explicitly requested repair and a new public wiki release on 28 November 2026. RC4 is the follow-up evidence correction after the RC3 public release. Historical RC2 local-only/NO-GO wording below remains an audit record, not the current owner decision.
+
+| RC5 check | Status | Recorded scope |
+| --- | --- | --- |
+| Full shader expression catalog | PASS (static) | EDF6 169 names: 133 Deferred/43 Forward with 10 overlaps, 3 without extracted stage; 64 named map entries independently enumerated |
+| Third legacy Field program | PASS (static) | Field_Parallax 186 DAG nodes; one-step height UV0 shift and separate dirt UV1 cross-checked with Ktaro HLSL |
+| AO workgroup declarations | PASS (native DXBC) | Seven original cs_5_0 programs, exact token lengths, dcl_thread_group: 8×8×1, 128×1×1, 1×128×1, 136×1×1, 1×136×1, 8×8×1, 8×8×1 |
+| Runtime AO frame dispatch and pixel parity | OPEN | Workgroup declarations and RDEF bindings are not a dispatch trace or final-frame evidence |
+| SunMaskTexture field provenance | PASS (cross-source) | Blender reads _sun[5] as mask_texture / SunMaskTexture; Ktaro does not sample it in its sky path; native use OPEN |
 
 | RC4 check | Status | Recorded scope |
 | --- | --- | --- |
