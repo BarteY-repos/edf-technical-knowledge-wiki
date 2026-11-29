@@ -17,6 +17,10 @@ Updated 29 November 2026. This file is an **editorial reconciliation register**,
 - Compared the original 14 November `edf5/photo-mode.md` against 25 November `edf5/pause-free-camera-post.md`, matching source fact IDs and comparing every complete `- [grade]` claim line. All **14 shared EDF5 IDs have byte-identical claim lines**. The source-file relocation is now documented in the existing EDF5 debug-camera/photo-mode appendix, without duplicating the claims or promoting their evidence level.
 - The other **4** fact IDs in the older EDF5 file are absent by ID from the later file; their retained historic treatment remains governed by `KH_SOURCE_DELTA_REVIEW.md`. New material unique to the later source was not categorized as an additional relocated record in this batch. This comparison does not certify gameplay behavior.
 
+### Incremental Knowledge Hub verification — batch 04 (29 November)
+
+- The original EDF6 `photo-mode.md` (14 November) and `pause-free-camera-post.md` (25 November) contain **11 shared fact IDs with byte-identical `- [grade]` claim lines**. The updated source path has been documented in the existing EDF6 appendix. The old file has 14 records and the newer file 12: **3 old IDs are absent by that ID**, and **1 new ID** is not a moved historical record. No absent fact was deleted or silently promoted to a runtime finding.
+
 ## Source authorities inspected
 
 | Source and latest known state | Scope | Integration disposition |
