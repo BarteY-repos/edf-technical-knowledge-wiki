@@ -1,6 +1,16 @@
-# EDF Technical Knowledge Wiki — beta RC5 extended EDF6 shader source and AO execution-shape notes
+# EDF Technical Knowledge Wiki — beta RC6 EDF6 AO CPU dataflow and full map shader DAG census
 
-**Update date:** 28 November 2026. **Target:** public GitHub Pages site on `main`.
+**Update date:** 29 November 2026. **Target:** public GitHub Pages site on `main`.
+
+## RC6: AO execution trace and expanded map shader color expression census (29 November 2026)
+
+- Independently re-opened the exact original EDF6 `EDF.dll` (SHA-256 `0d5092393a1b9d8f1b75b0c93d8a8f65615a36a92c46e40349c2b66c733d0916`). Its renderer CPU code calls the AO processor at RVA `0x1177610`; this executes at half resolution, selects linear depth, executes both Alchemy programs in sequence and repeats the two directional blur programs under the configured iteration count.
+- Verified the AO-output object stored at `AO+0x110` (equivalent to `renderer+0xE28`) and read by deferred-combine setup, which binds its SRV at `t9`. The three conditional lighting programs at file offsets `0x1FC9A90`, `0x1FCD4B0`, `0x1FD1540` share `g_ambient_occlusion t9` in their reflected resource contracts; CPU code issues their combine `Dispatch`, grouped by `ceil(width/16)` and `ceil(height/16)`. File offsets differ from article RVAs by exactly `0x1E00`.
+- The precise AO→SRV `t9`→executed combine dataflow, previously open after RC5, is now **static native-code evidence**, not merely resource compatibility. The actual blur/sampling math, individual branch frequency, runtime texture contents, sRGB path and final pixel parity have **not** been proved by an in-game frame capture.
+- Re-audited all 169 EDF6 named shader DAG records in the external Blender MDB add-on 1.9.4.0040. A reproducible, normalization-based check detects the algebraic `b+f*(1−b)` pattern in **57 programs**, including **26 `SND_MAP_*` families**, on all three RGB roots. The seven-family subset in the prior working summary was incomplete; the base `SND_MAP_OBJECT`, `SND_MAP_BUILD_BASIC`, `SND_MAP_BUILD_WINDOW` and `SND_MAP_CAVE_NOOCC` also qualify. This does **not** mean `b` and `f` have identical semantics, and says nothing about the distinct FMB FieldRender shader.
+- Published an independent checker `tools/audit_edf6_whitening.py` that accepts the researcher's externally supplied ZIP. It contains no game bytes or copied third-party program content. Added cross-links to the shader guide, general Shaders entry, community rendering note and cross-generation lighting note; the historical RC4/RC5 limits remain legible but explicitly superseded where later direct CPU evidence closes them.
+
+## Previous RC5 source-expansion release
 
 ## RC5: deeper cross-source shader/MAE/AO audit (28 November 2026)
 

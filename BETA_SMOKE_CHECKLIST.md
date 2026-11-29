@@ -1,4 +1,15 @@
-# Beta RC5 — extended named shader and AO workgroup verification (28 November 2026)
+# Beta RC6 — AO execution and shader DAG verification (29 November 2026)
+
+| RC6 check | Status | Recorded scope |
+| --- | --- | --- |
+| Original EDF6 DLL provenance | PASS (exact bytes) | SHA-256 `0d5092393a1b9d8f1b75b0c93d8a8f65615a36a92c46e40349c2b66c733d0916`; PE64 sections map DXBC file offsets to RVA with `+0x1E00` |
+| CPU AO call sequence | PASS (static disassembly) | Caller `0x1130A96`, half-resolution AO `0x1177610`, sequential Alchemy programs, configuration-controlled blur loop |
+| AO result alias and deferred combine | PASS (static disassembly) | AO `+0x110` = renderer `+0xE28`; `0x1130DA6–0x1130DE7` binds `g_ambient_occlusion t9`; conditional combine Dispatch at `0x1131198`/`0x1131233` |
+| Algebraic Deferred color shape | PASS (source extracted) | Normalized `b+f*(1−b)` detected on RGB roots in 57/169 shader names, 26 `SND_MAP_*`; external archive analyzed without redistribution |
+| AO blur numerical kernel / final sRGB / pixel capture | OPEN | Static CPU flow does not imply pixel-exact or scene-specific live-game parity |
+| Reproducibility and link/search integrity | PASS (local static) | 169 source shader programs read; 57 matches including 26 SND_MAP; 598 HTML, 595 matching catalog/search IDs, 13,633 local links including 8,225 fragments, 0 broken paths/IDs, JS syntax and release hashes checked |
+
+## Historical RC5 verification
 
 **Publication authorization:** the project owner explicitly requested repair and a new public wiki release on 28 November 2026. RC4 is the follow-up evidence correction after the RC3 public release. Historical RC2 local-only/NO-GO wording below remains an audit record, not the current owner decision.
 
