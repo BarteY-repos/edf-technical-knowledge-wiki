@@ -61,6 +61,10 @@ Updated 29 November 2026. This file is an **editorial reconciliation register**,
 
 - `edf6/enemies.md#weapon-ex-constraint-parts`: the 25 November source now reports re-reading `46C530`, `4A4BA0` and `4A4C80` in a decompilation mirror. The `constraint_parts` name is resolved via `4930C0(humanoid+0x6C0, name)` from the generic humanoid part table and a weak reference is stored at weapon `+0x5B8/+0x5C0`; the enabled gate tests `[part+0xA8] > 0`. Reconciled the existing specialist with the separate weapon-drop source's HP interpretation and its link. The earlier assertion that the lookup precedes SoftBody arm creation is explicitly **not checked** by the newer re-read; no original-binary or in-game test was performed in this batch.
 
+### Incremental Knowledge Hub verification — batch 15 (29 November)
+
+- `edf6/havok-runtime.md#motion-properties-library`: the 25 November `how` field now reports that the default motion presets, including the DEBRIS gravity coefficient, were re-read in the decompilation of `DCFA10` and agree with the original static interpretation. The exact preset writes were already represented in the same specialist under `motion-properties-ctor-presets`; linked the older general-library description to that existing detail and updated its evidence classification. No additional formula, native-body test or arbitrary property override is inferred.
+
 ## Source authorities inspected
 
 | Source and latest known state | Scope | Integration disposition |
