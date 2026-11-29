@@ -69,6 +69,10 @@ Updated 29 November 2026. This file is an **editorial reconciliation register**,
 
 - Historical absent ID `edf6/bullet-collision.md#map-object-layers` asserted that layers 15/16/17/18/20 are assigned **only** by map/building creators. The 25 November `class-layer-8-14-15-17-19-22-29` inventory contradicts this exclusivity: layer 17 also covers EventAnimationObject, EventHelicopter, FarEventObject and CaveWall, and AntHill is assigned 15. Corrected the existing old-ID specialist in place, linked the newer class-layer source and marked the historic entry as superseded **only on exclusivity**. Did not delete the original constructor address evidence or claim independent disassembly, exhaustive class coverage, or live body contacts.
 
+### Incremental Knowledge Hub verification — batch 17 (29 November)
+
+- Historical absent ID `edf6/file-formats.md#mapb-mapo-layout`: the archived source trace's MAPO 0x1C-byte per-record field `+0x18` was described as a pointer into the header's `+0x58` array. The newer `mapo-per-record-entry` explicitly corrects its target to the header's `+0x10` (int, int, float) array after a source-reported survey of 92 shipped MACs. The corrected fact was already present elsewhere in the specialist but the historical raw trace was not visibly qualified; added a warning and link immediately above the retained raw record. This updates the documented layout precedence only: no fresh native parsing, writer roundtrip or in-game validation.
+
 ## Source authorities inspected
 
 | Source and latest known state | Scope | Integration disposition |
