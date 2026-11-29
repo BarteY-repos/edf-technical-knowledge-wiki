@@ -13,7 +13,7 @@
 <li>edf6: reached from the game system at <code>+0x40</code> (X/Y/Z min at <code>+8</code>..<code>+0x10</code>, max at <code>+0x18</code>..<code>+0x20</code>) | ref: edf6/globals.md#game-system-fields | evidence: static (Cheat Engine tables)</li>
 <li>Differences noticed: different access path and field offsets; same idea (an axis-aligned min/max box).</li>
 <li>Confidence in the mapping: medium (same concepts and class names, separate authors).</li>
-<li>Added: 2026-10-16 src: novae (ajane), KittopiaCreator's EDF6 research</li>
+<li>Added: 2026-10-16 src: novae (ajane), KittopiaCreator's EDF6 research. The EDF4.1 bounds and radar-scale comparison were added from a separate 2026-11-19 source reading; do not treat the older date as verification of those later rows.</li>
 </ul>
 <h2 id="nov25-radar-scale-range">Radar range, scale and marker dimensions</h2>
 <p>The native radius is 200 m in each game, not an adjustable player option. Constructors write per-title scales once; patching the underlying <code>200.0</code> reference changes the range. Differences include the icon scale and the altitude term, not merely the palette. Source: the Knowledge Hub <code>crosswalk/radar-and-map-bounds.md</code>, game-native refs below; static/source-reported, no gameplay retest.</p>
