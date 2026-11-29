@@ -26,6 +26,8 @@ The continued branch review also adds [HUD view jobs, gauge layouts, split-scree
 
 For modders and conversion work, the new [three-generation live-object identity matrix](articles/docs-gameplay.html#cross-generation-live-object-identity) distinguishes RTTI class, SGO subtype, player/NPC link, team relation and actual displayed labels; the conflicting EDF5 SGO-name read remains expressly unverified.
 
+The review branch now also differentiates [opaque deferred fog and local cubemap weather loading](articles/edf41-edf5-edf6-deferred-lighting-global-local-cubemaps.html#cross-generation-fog-and-local-cubemap-lifecycle), [spider-web head/node/segment collisions](articles/edf5-spider-web-bullet-rope-grab-and-physical-pull.html#web-head-nodes-and-segments-across-three-games), [per-generation crate object layout and pickup radius](articles/edf41-edf5-edf6-item-crate-accumulator-and-category-probabilities.html#crate-object-layout-and-actual-pickup-radius) and [network killer identity versus loot-spawn authority](articles/edf41-edf5-edf6-kill-merit-credit-and-callin-compression.html#online-kill-credit-does-not-own-loot-spawn). All four are Knowledge Hub source comparisons, not new game tests or live-site publications.
+
 ## Read locally
 
 This is a static HTML/CSS/JavaScript site; no build step or backend is needed. Serve the repository directory over HTTP, for example:

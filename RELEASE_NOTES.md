@@ -19,6 +19,15 @@
 - Added a cross-generation live-object identity table: RTTI class versus subtype SGO, team field versus directional hostility, player-link checks versus SoldierBase NPCs, text lookup versus screen nameplates, and team-colored radar dots versus per-kind icons. Preserved the contradictory EDF5 SGO name-pointer reading as **unverified**, and retained the contributor-reported Mission Restart crash from writing the EDF5 team field directly.
 - Added discoverability from Gameplay &amp; AI, refreshed only three modified HTML search records and retained every existing article URL. No GitHub Pages deployment or modification of `main` is part of this update.
 
+### Further four-topic Knowledge Hub reconciliation on the review branch
+
+- Re-read the original 25 November Knowledge Hub crosswalks for **deferred lighting/reflections (23 rows), webs/map collision (27), pickups (25) and online kill credit (22)**, then checked their EDF4.1/5/6 native research records. Integrated **97 more source comparison rows at the topic level**, reaching 519 topic-level rows covered by the branch's comparison sections. This is **not** an assertion of per-row runtime verification or completion of the 629 initially page-less crosswalk rows.
+- Explained the three opaque deferred fog paths, the different shadowless lighting treatment and map/weather-owned local cubemap lifecycle (including EDF6's developer-preview reload, not a demonstrated gameplay hot reload). Preserved separate forward material fog and the original no-pixel-parity boundary.
+- Separated the spider-web bullet head, ten Verlet nodes and segment collision filter; EDF5's excluded map layers and EDF6's map-inclusive collector cannot be generalized into an untested EDF5 head-stop or universal wall immunity. Qualified the thin-cave-wall report as an interpretation.
+- Added distinct EDF4.1/5/6 <code>DropItemManager</code> and crate-Unit layouts and soldier/seat pickup radii. Distinguished successful crate pickup, healing, animation effects and online claim arbitration.
+- Separated transport of lethal hits, local-controller kill counters, TeamManager merit and crate-drop spawning authority. EDF5 host-gated spawn and EDF4.1 owner-gated spawn are backed by different source paths; the EDF6 drop-owner comparison was explicitly absent from this source round.
+- Source attributions and original reference IDs preserved; no private binaries or game assets included. Four existing HTML pages and their search entries changed, with no new article URLs or GitHub Pages action.
+
 ---
 
 ## Previous RC8 public release
