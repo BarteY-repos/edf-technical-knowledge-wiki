@@ -37,6 +37,10 @@ Updated 29 November 2026. This file is an **editorial reconciliation register**,
 
 - `edf6/netcode.md#net-world-snapshot-buffer`: old `how` labelled the buffer fields not re-read. The 25 November source now cites a decompilation re-read of `174FC30` (data/capacity/size free and clear), `6B4760`/`6B48A0` (nonzero size gate), generic `58AD0` (byte-buffer reserve, 32 callers) and writer `54160` storing `DSGO` immediate at `5428B`. Updated the existing specialist netcode article to reflect these exact source-reported checks and the generic reserve-helper boundary. No in-game restore, desync, or independent code re-read occurred in this batch.
 
+### Incremental Knowledge Hub verification — batch 09 (29 November)
+
+- `edf6/netcode.md#net-lobby-search-chain`: old basis said the EOS path was not re-read. The 25 November source reports an `fn.py` check of six named LobbySearch/JoinLobby imports, vtable slot 6 (`+0x30`) on both `eos::lobby::Room` (`17EC968`) and `eos::RoomImpl` (`17ECA00`), and the `12B0970` jump stub to `12B2770`; `12B1CF0` explicitly remains unchecked. Reconciled this source-evidence boundary in the existing netcode article without claiming an in-game lobby or packet capture.
+
 ## Source authorities inspected
 
 | Source and latest known state | Scope | Integration disposition |
