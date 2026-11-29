@@ -12,6 +12,11 @@ Updated 29 November 2026. This file is an **editorial reconciliation register**,
 - `edf6/netcode.md#net-walk-sync-control` in the 25 November export now explicitly distinguishes the decompiled `77C6D0` dot-product turn condition (`0.7`, approximately 45.6°) from the still-unverified class-specific 90/60/40-frame walking-position-send periods. The only observed ant 90/40 selector described there applies to the NetworkObject pose period (`+0x2011`), not a demonstrated `WalkCharacterSyncControl` schedule. Corrected the specialist netcode article's verification basis and the cross-referenced movement summary; preserved the older raw text as historical source wording. No new local decompilation or 2-PC packet capture.
 - Scope: **one source verification update and one dependent qualification in one existing article**; search-index refresh remains a separately tracked maintenance batch.
 
+### Incremental Knowledge Hub verification — batch 03 (29 November)
+
+- Compared the original 14 November `edf5/photo-mode.md` against 25 November `edf5/pause-free-camera-post.md`, matching source fact IDs and comparing every complete `- [grade]` claim line. All **14 shared EDF5 IDs have byte-identical claim lines**. The source-file relocation is now documented in the existing EDF5 debug-camera/photo-mode appendix, without duplicating the claims or promoting their evidence level.
+- The other **4** fact IDs in the older EDF5 file are absent by ID from the later file; their retained historic treatment remains governed by `KH_SOURCE_DELTA_REVIEW.md`. New material unique to the later source was not categorized as an additional relocated record in this batch. This comparison does not certify gameplay behavior.
+
 ## Source authorities inspected
 
 | Source and latest known state | Scope | Integration disposition |
