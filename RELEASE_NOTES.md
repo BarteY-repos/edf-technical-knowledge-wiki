@@ -2,6 +2,11 @@
 
 **Prepared:** 29 November 2026. **Destination:** `research/kh-semantic-reconciliation` only. This candidate is not a release to `main` or the live GitHub Pages wiki.
 
+### Dedicated source-page corrections following the original comparison audit
+
+- The previously imported 25 November Knowledge Hub observations were present in specialist articles, but two older <code>kh-crosswalk-*</code> pages still omitted newer source sections. Added the three-game <code>GameObjectBase</code> SGO file-cache/name lookup (five source rows), including its unresolved EDF5 history and absent live dereference, and the deferred-lighting fog/cubemap load comparison (ten source rows), including EDF5/6 weather-owned volumes, the 25×25×25 grid and no proven gameplay hot reload.
+- The source ledger's 55 nonexact rows are literal mismatches, not necessarily missing behavior. **15** are now directly reconciled on their canonical dedicated pages; the remaining 40 require case review, though save-data, radar and UI menu meanings are already represented. No new source claims were promoted to runtime evidence. Existing page URLs and fact anchors remain intact, with two refreshed search texts and no publication to <code>main</code> or Pages.
+
 ### Continued 29 November source audit: remaining comparison topics and successor precedence
 
 - Reopened the original 25 November Knowledge Hub export and complete 74-removed-record ledger; reviewed the 16 named successor anchor cases, retaining the original IDs and historic source wording where appropriate. Corrected misleading legacy paragraphs in EDF5 decal/particle/effects, map-instancing, Umbra class and EDF6 Havok ownership notes. Specific contradictions resolved include <code>DecalBase+0x138</code> as a registration/singleton flag, hard decal eviction destroying the object, full <code>EffectLimitter</code> pools refusing new spawns, and <code>ModelDebris</code> not representing building rubble. Historic uncertainty and a later correction are now visibly separated.
