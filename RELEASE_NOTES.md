@@ -1,4 +1,19 @@
-# EDF Technical Knowledge Wiki — beta RC8 original-source and Knowledge Hub reconciliation
+# EDF Technical Knowledge Wiki — RC9 candidate (review branch, no Pages deployment)
+
+**Prepared:** 29 November 2026. **Destination:** `research/kh-semantic-reconciliation` only. This candidate is not a release to `main` or the live GitHub Pages wiki.
+
+## RC9 candidate: semantic corrections and five cross-game comparison domains
+
+- Audited the 14→25 November Knowledge Hub changed/removed ledger beyond raw ID counts. Of 113 changed claim texts, many are editorial/reference changes; seven priority technical candidates were checked against existing RC2 KH pages and already had the newer interpretations there. The **separate Nephila conversion article** still repeated an earlier EDF4.1 DLC `0.01` claim as fact: it now identifies the number as a historical, no-longer-corroborated attribution while retaining the positional-versus-named parameter mismatch.
+- Checked all 16 named successor anchors among the 74 removed historical facts; all exist in the current KH articles. A removed source record is **not** presumed technically false, and no historical anchors were mechanically deleted.
+- Integrated source comparisons from five otherwise page-less Knowledge Hub crosswalk domains into four existing technical overview pages: **74 game-state**, **44 threads**, **30 frame-pacing**, **43 decals** and **42 netcode** source rows (233 comparison rows grouped by topic). The new material distinguishes build-specific offsets, observed versus inferred behavior, cross-game incompatibilities and missing runtime tests. This is topic-level semantic reconciliation, **not** individual certification of 233 engine assertions or closure of the 629-row page-less queue.
+- Corrected an outdated EDF5 decal uncertainty: a later static source pass resolves that hard eviction deletes the decal. Added the EDF5/EDF6 lifetime/manager/layout and spawner comparison, G-buffer `g_xgl_id == 1` receiver restriction and the absence of the same projected-decal system in EDF4.1; no decals-on-rubble mod was runtime qualified.
+- Differentiated mission-script state, UI network-location enum, online-mode selection, pause-menu bit and effective pause mask; documented renderer-versus-game-thread ownership and different limiter behavior in EDF4.1/5/6. Netcode comparison separates Steamworks/EOS transport, sync masks, scripted start barriers, hit ownership, final-mission join gates, world snapshot and stock host-migration uncertainty.
+- Search records updated for only the five changed HTML articles, existing article IDs/URLs preserved. Static verification is recorded separately in `BETA_SMOKE_CHECKLIST.md`. The candidate contains **no retail game files, copied source archives, new runtime tests or live-site deployment**.
+
+---
+
+## Previous RC8 public release
 
 **Update date:** 29 November 2026. **Target:** public GitHub Pages site on `main`.
 

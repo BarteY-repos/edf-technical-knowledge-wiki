@@ -1,4 +1,18 @@
-# Beta RC8 — multi-source technical reconciliation (29 November 2026)
+# RC9 candidate — source-semantic reconciliation, review branch only (29 November 2026)
+
+| RC9 check | Status | Evidence boundary |
+| --- | --- | --- |
+| Changed-claim priority review | PASS (targeted editorial audit) | Seven priority changed claim IDs inspected and already reflected in the RC2 KH pages; the older Nephila specialist article corrected. Other claim-text changes still need review. |
+| Removed historical IDs | PASS (16 named-successor existence check) | All 16 named successor anchors found; remaining 74 historical anchor dispositions are not certified. No mechanical deletions. |
+| Five source comparison domains | PASS (topic-level editorial crosswalk) | 74 game-state + 44 threads + 30 frame-pacing + 43 decals + 42 netcode source rows addressed in existing articles; static comparison, not 233 per-fact runtime verifications. |
+| Page output, catalog and fragments | PASS (local static) | 598 HTML files, 595 catalog and 595 search IDs, 13,667 local links including 8,254 fragments; zero missing paths/anchors. |
+| Search/JS/manifest and patch integrity | PASS (local static and manifest) | Five article search texts refreshed; `node --check assets/site.js`, `git diff --check`, `tools/check_static_site.py` and regenerated `SHA256SUMS.txt` check exit 0. |
+| Live EDF4.1/5/6 runtime and multiplayer parity | **OPEN** | No new game test. Inferred pause, decal receiver variants, host migration and threading are not marked runtime PASS. |
+| Branch-only publication | SEPARATE REVIEW TARGET | Commit only to `research/kh-semantic-reconciliation`; public `main` and GitHub Pages must remain unchanged. Verify remote refs after publishing this candidate branch. |
+
+---
+
+# Historical beta RC8 — multi-source technical reconciliation (29 November 2026)
 
 | RC8 check | Status | Recorded scope |
 | --- | --- | --- |
