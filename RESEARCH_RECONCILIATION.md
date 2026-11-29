@@ -45,6 +45,10 @@ Updated 29 November 2026. This file is an **editorial reconciliation register**,
 
 - `edf6/bullet-collision.md#collision-table-full`: the 25 November source supplements the `105510` constructor-derived filter table with a reported `collision_pairs.py` read of 141 `D92E50` enable calls, matching all 16 layer-17 partners. It explicitly supersedes the too-narrow historical "only bullets and rays" statement, already corrected under `ragdoll-layers-death-contact-2`. Updated the EDF6 collision-table specialist with this method and a link to the corrected ragdoll record; changed misleading "measured" wording to "static" because no gameplay collision run was performed here.
 
+### Incremental Knowledge Hub verification — batch 11 (29 November)
+
+- `edf6/netcode.md#net-sync-families`: the 25 November source replaces an older blanket "not re-read" method with a reported vtable/RTTI re-read: `7558D0` as slot 1 of `eos::Event_Mission` (`17ED190`), the three `Sync_Mission*` name pointers/stubs (`17EC8A8`/`17EC8C0`/`17EC8D8`; `73F2C0`/`73F2D0`/`73F2E0`) resolving via `73EBD0`/`73ED80`, and the `eos::MissionWait` type/vtable (`17E9960`). Corrected the existing netcode specialist's evidence basis. Protocol numbers 2/3/4 remain the original project's assertion; no fresh local disassembly, packet capture or runtime check.
+
 ## Source authorities inspected
 
 | Source and latest known state | Scope | Integration disposition |
