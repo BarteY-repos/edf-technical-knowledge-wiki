@@ -41,6 +41,10 @@ Updated 29 November 2026. This file is an **editorial reconciliation register**,
 
 - `edf6/netcode.md#net-lobby-search-chain`: old basis said the EOS path was not re-read. The 25 November source reports an `fn.py` check of six named LobbySearch/JoinLobby imports, vtable slot 6 (`+0x30`) on both `eos::lobby::Room` (`17EC968`) and `eos::RoomImpl` (`17ECA00`), and the `12B0970` jump stub to `12B2770`; `12B1CF0` explicitly remains unchecked. Reconciled this source-evidence boundary in the existing netcode article without claiming an in-game lobby or packet capture.
 
+### Incremental Knowledge Hub verification — batch 10 (29 November)
+
+- `edf6/bullet-collision.md#collision-table-full`: the 25 November source supplements the `105510` constructor-derived filter table with a reported `collision_pairs.py` read of 141 `D92E50` enable calls, matching all 16 layer-17 partners. It explicitly supersedes the too-narrow historical "only bullets and rays" statement, already corrected under `ragdoll-layers-death-contact-2`. Updated the EDF6 collision-table specialist with this method and a link to the corrected ragdoll record; changed misleading "measured" wording to "static" because no gameplay collision run was performed here.
+
 ## Source authorities inspected
 
 | Source and latest known state | Scope | Integration disposition |
