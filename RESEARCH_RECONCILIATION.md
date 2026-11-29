@@ -21,6 +21,10 @@ Updated 29 November 2026. This file is an **editorial reconciliation register**,
 
 - The original EDF6 `photo-mode.md` (14 November) and `pause-free-camera-post.md` (25 November) contain **11 shared fact IDs with byte-identical `- [grade]` claim lines**. The updated source path has been documented in the existing EDF6 appendix. The old file has 14 records and the newer file 12: **3 old IDs are absent by that ID**, and **1 new ID** is not a moved historical record. No absent fact was deleted or silently promoted to a runtime finding.
 
+### Incremental Knowledge Hub verification — batch 05 (29 November)
+
+- Audited the five source fact IDs new to the relocated EDF5/EDF6 camera/post files. All five already have individual canonical anchors: three EDF5 pause-update entries in `kh-edf5-system.html` and one post-chain dispatch each in `kh-edf5-rendering.html` and `kh-edf6-rendering.html`. Recorded the exact mapping in `KH_SOURCE_DELTA_REVIEW.md` instead of duplicating technical paragraphs; no new original-binary check is claimed.
+
 ## Source authorities inspected
 
 | Source and latest known state | Scope | Integration disposition |

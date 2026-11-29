@@ -2,6 +2,20 @@
 
 Editorial check: 29 November 2026. Source: original 25 November Knowledge Hub export and the 28 November source-row ledger. Destination: the existing offline/static Megawiki pages on the research branch, **not** a published runtime certification.
 
+## Photo-mode source relocation and distinct new facts (29 November check)
+
+Compared the original 14 November `edf5/photo-mode.md` / `edf6/photo-mode.md` with the 25 November `edf5/pause-free-camera-post.md` / `edf6/pause-free-camera-post.md`, keyed by fact ID and complete claim line. **25 moved fact IDs** (14 EDF5, 11 EDF6) retain byte-identical `- [grade]` claim lines; their newer source paths are now noted in the existing camera appendices. There are **five genuinely new fact IDs** in the two destination files, and all five already have distinct anchors in other current wiki articles:
+
+| New source fact ID | Existing destination anchor |
+| --- | --- |
+| `edf5-pause-clocks` | [`kh-edf5-system.html#kh-edf5-pause-clocks`](articles/kh-edf5-system.html#kh-edf5-pause-clocks) |
+| `edf5-pause-no-redraw-request` | [`kh-edf5-system.html#kh-edf5-pause-no-redraw-request`](articles/kh-edf5-system.html#kh-edf5-pause-no-redraw-request) |
+| `edf5-pause-safe-update` | [`kh-edf5-system.html#kh-edf5-pause-safe-update`](articles/kh-edf5-system.html#kh-edf5-pause-safe-update) |
+| `edf5-post-chain-dispatch` | [`kh-edf5-rendering.html#kh-edf5-post-chain-dispatch`](articles/kh-edf5-rendering.html#kh-edf5-post-chain-dispatch) |
+| `edf6-post-chain-dispatch` | [`kh-edf6-rendering.html#kh-edf6-post-chain-dispatch`](articles/kh-edf6-rendering.html#kh-edf6-post-chain-dispatch) |
+
+The absent-in-new-file older IDs (4 EDF5 and 3 EDF6) are not automatically invalidated. This check confirms source-ID presence and article placement, **not** fresh disassembly, full claim-level source parity, or game runtime behavior.
+
 ## Dedicated crosswalk rows without exact string matches
 
 The ledger marked **55** new/relocated source rows `source_text_not_exact_in_article` because the complete source *sentence* was not copied literally. That is a string comparison, not a missing-meaning verdict. Compared each group with the existing dedicated page; 15 technically useful source rows had already been added in the preceding dedicated-page pass, and the remaining **40** have their relevant semantics or attribution represented already. They do not justify inserting duplicate engine assertions.
