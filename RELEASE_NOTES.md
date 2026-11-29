@@ -1,8 +1,18 @@
-# EDF Technical Knowledge Wiki — beta RC7 cross-project original NAV and friend-spawn evidence
+# EDF Technical Knowledge Wiki — beta RC8 original-source and Knowledge Hub reconciliation
 
 **Update date:** 29 November 2026. **Target:** public GitHub Pages site on `main`.
 
-## RC7: full original Hornetcave NAV topology and native friend-position ray (29 November 2026)
+## RC8: missing source connections, revised class identity and outstanding source-ledger accounting (29 November 2026)
+
+- Reconciled the original EDF4.1 147-script R166–R178 source analysis into the missions/RMPA reference. Recorded **458 route sets, 3,999 waypoints, 6,470 source link references**, the two inactive dangling M995 targets, 306 friend-handle routing witnesses, and the separate native 2,000 CreateEnemy / 205 enemy handle-route evidence. This is a source/CFG census, not a game-runtime route test; kept the earlier 141-mission EDF5 audit separately scoped.
+- Promoted the R276/R301 original EDF6 native filter construction: 32×32 initial matrix, 141 pair updates, startup 18↔22 allowed vs. 18↔23 blocked, the live-body `+0x8C` query and later write/notification path. Clarified that initial layer table bits do not assert actual NPC first contact or final runtime body filter.
+- Linked native `hknpCompressedMeshShape::queryAabb` R312–R314 to section stride, key decomposition, child-parent key prefix, **`hit+0x4C` shapeKey and separate `hit+0x48` bodyID**. Independently disassembled the original DLL index extraction around `0x15A992D–0x15A9956`; no actual accepted M158/M304 hit is claimed.
+- Reconciled the 19 November Knowledge Hub building-destruction comparison across EDF4.1/EDF5/EDF6: part-breaking slot/callback differences, 0x38 versus 0x120 record widths, layer-30 EDF5 rubble sinking versus EDF6's `State_Wipe`, and a substantive **`ModelDebris` != `MapObject_CrashModel`** correction. Corrected the earlier EDF5 article that had left ModelDebris's role unresolved.
+- Recorded the actual R337→R340 project boundary: 21 original-source mission pairs across four map families/nine supported weathers as an offline stage; the latest R340 installed-CPK-only builder and its 118+4 tests are **source-only**, not a Windows game replay or an installable MissionBundle. Earlier R338/R339 preconverted archive distribution is superseded as the intended builder architecture.
+- Expanded `RESEARCH_RECONCILIATION.md` with the untouched Knowledge Hub ID-level queue: 1,313 changed existing facts (113 claim texts), 74 removed yet anchored IDs, 121 removed crosswalk rows (105 relocated), 794 new/relocated rows (629 without a dedicated crosswalk page). These numbers are **audit units, not a claim of equally many missing technical facts**. This RC8 batch does not finish the queue.
+- Refreshed the six modified article search texts from the rendered content, kept catalog IDs/URLs stable and rechecked static links, fragments, JS and checksums. No original game binaries, commercial assets, private coordinates, conversion output or third-party source packages were committed.
+
+## Historical RC7: full original Hornetcave NAV topology and native friend-position ray (29 November 2026)
 
 - Reconciled the original-source EDF4.1→EDF6 MissionPack research master (v3.67, R340, 28 November) against the wiki's November 17 navigation article, without confusing source-generated neutral HKT with retail EDF6 NAV or with a qualified playable patch.
 - Added the R145/R146/R239 source-to-native case for <code>IG_HORNETCAVE01</code>: 27,440 complete original collision triangles form one 3D component, but 6,354 selected upward triangles form 21 components. The generated LOW/HIGH 110-tile/8,294-face HKT outputs likewise have 21 **face-level** components despite one connected **section** graph; 8,286/8,294 exact original face owners are qualified, eight are explicitly unqualified. The fact that authored M146 squad candidate faces lie in different components is already explained by the upward original source subset; no unwarranted claim of a broken serializer.

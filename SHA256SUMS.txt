@@ -1,10 +1,10 @@
 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  .nojekyll
 23240f8989b45361d380503d076bf74258c6def0b44ed44ab2398e20df99b330  404.html
 e07f11732633e561de2bc23936131274d3506f5fdb42bd05347482e7eacad5df  BETA_README.md
-b7348a7bc09b95cbe86b13f4aeaab570359b8d7c1a424c952d6f08b987c2d5e7  BETA_SMOKE_CHECKLIST.md
-083787f5613cd107edf900786d840c4f1b584026d8033acf529d01b9248b6da8  README.md
-b529011503c5229f9be2e1562edc17daa97e2d4d6999de680ebf5684e0835dd5  RELEASE_NOTES.md
-7e50b0fcc76af28e661dc9b228e43f1b3e14aee76f739ab088599e529889cdea  RESEARCH_RECONCILIATION.md
+0c5e52e4a7ac49ece5d451e54743600d9c1daabd155fb7aeaafe1b8c908375e0  BETA_SMOKE_CHECKLIST.md
+2e2fc7f2a33ec3dc9fecdf0272dae3af9a6c873e8d010bd6ec5d2975cd33e2c1  README.md
+5ca8833c00f858c5b2bae99075dc86868ea0509d23c00da9609cbf63d5daea19  RELEASE_NOTES.md
+401c4be956af89874e9a8599d8ad3b959e3347f0474437a298052b90677222fd  RESEARCH_RECONCILIATION.md
 a7446c7ac816dd97201f99c0c12f774f221dccbf6f7396f9e408de4ae9c50d7d  all-articles.html
 d120b55f801341a94d7805da1be297fd1e699f636f233540b112d06da85be0de  articles/animation-canm-cas-and-mab-formats-explained.html
 e974a99937c289587fa780034fbe184226964486358cdb26a4c99b47f34f2d2c  articles/animation-cas-canm-cross-generation-structure-and-key-conversion.html
@@ -138,7 +138,7 @@ e55fd2ad55e828e98f69ff44ef5c4060559357c29cfa2034cbb1d8e37d4eb45a  articles/edf5-
 8051aea65ae30e3f096ed3b5fca798630595ef66b39718d100851fe3cc9b9192  articles/edf5-map-hkt-body-construction-collision-layer-map.html
 dde9e81cd41a3914cb68746092478badb53aca87075e35025bbec69c6a3d0f31  articles/edf5-mapb-placement-record-and-preload-class-reference.html
 efb9dc4fdfc65be20a58f383c7662bdc1ba3526c0b2503d8bbb0eaa0420f6933  articles/edf5-mapo-part-tables-structure-lod-and-rubble-pairs.html
-9203354af6a1c786efdff531c957fb694ca2ae0e28ee82ee310633bcdd9f92e5  articles/edf5-mapobject-damage-collapse-structure-and-grown-tree-fall.html
+4d2b9f8c7a120b5c109245c33e198ecb1663eec6d518fb6a8b8399be7523f4bb  articles/edf5-mapobject-damage-collapse-structure-and-grown-tree-fall.html
 06b9de13993292453abfc6875ab394d57c9f15add1678ac1199fb5083490017c  articles/edf5-maprenderer-instancing-pose-32byte-and-lod-unit-graph.html
 5c668166d4c2b0edc54c082d73237dc3ab045e882eba011a333625616bd6f177  articles/edf5-menu-settings-layout-rows-cursor-scroll-and-class.html
 74f8809788b0dc2548bdba36a061516158f8be34774eee205cb6325417ce8248  articles/edf5-mission-placed-boardable-versus-npc-driven-vehicles.html
@@ -201,7 +201,7 @@ c36973850fc17fe307361e1c4774945da1ddad40f68e617dfa328acfe0663fd4  articles/edf6-
 8024496d7d31332be56fe31f53e606729ba02368e2aa168780817b39af161ee4  articles/edf6-havok-2020-tag0-container-sdkv-type-data-index.html
 6a8417b34460d01c3dc35fbd9227eba607d3e540fd12cbfceb0754e23481e76b  articles/edf6-havok-compressed-mesh-mass-interior-flag-unknown.html
 ed9b29948b325a5efcb4001ff6dc13f77f5fea6023f664f32b93d900900bc4f4  articles/edf6-havok-compressed-mesh-packed-shared-vertices-quads.html
-6d9b488c5fe910927200fe5736e529c9f2377a7eb52158ebdbd37643fba84fa3  articles/edf6-havok-compressed-mesh-shape-keys-aabb-trees.html
+0cb93ea3d6792295bff668b4b57d41eb08f95ed1f4ad4e405e955f6346357092  articles/edf6-havok-compressed-mesh-shape-keys-aabb-trees.html
 aefb80f924082fea5a90068a621b015c7db666d6c89d51f72c796d1bc442f547  articles/edf6-havok-joint-limit-pivot-motor-constraint-values.html
 1b59e2213c931e3974fce40cadd1601b1677a259576a08356777cd0675144a3b  articles/edf6-havok-shkt-physics-scene-ragdoll-tree-and-classes.html
 bd99f4ab93549a4022edb502df41d02ee92013924c3e2fd5ea2f14de3ae288b5  articles/edf6-havok-tagfile-native-item-order-and-padding-properties.html
@@ -223,7 +223,7 @@ e6c075f5d575caee973ca741d70909fd86fcee3aefe5f1f7733b87ac92cae4f4  articles/edf6-
 eacbe75ef09c1adb17c6c7658f086d8dccf6e4c7fb64abbae07bf6b55e2d265b  articles/edf6-mission-start-loadout-records-negative-weapon-ids-and-limits.html
 c59f5500e151e0190e4609e20f9dbc9231d22e1a938dffef25902c0506b4b25d  articles/edf6-mothership-core-timers-genocide-cannons-and-identity.html
 f7d4f846f05c8aec92f56d4de3fd826ed45ae7ff1033a3dc6db9a0250cffa4bc  articles/edf6-native-brdf-common-clip-light-mdb-abi.html
-dfad9cc1639ae98db28d28204094121c886c194ddcb62926ecdfae8af1ce15f4  articles/edf6-native-bullet-filters-stop-vs-hit-and-collision-layers.html
+1fe3a41ec5ec4f63611c436e88dfc43f9003b5de3ebe4a7649f0f943582be1d1  articles/edf6-native-bullet-filters-stop-vs-hit-and-collision-layers.html
 50780e2894a0ee1a259c57426fc565a56c595849f5670a00606e8f2fc364aa8f  articles/edf6-native-debug-camera-pause-and-tone-exposure-chain.html
 ff0100cc1ccd06db57e35a6f8d30b4d2c43c393359c54f425753b7a61a5e2af6  articles/edf6-native-enemy-despawn-timers-and-visual-persistence.html
 7bc5013bfc7f2dcc77fcdfd54793da4287b7a8112666e4ba9adf69df83f07922  articles/edf6-native-lobby-async-pack-publication-hui-lifecycle.html
@@ -495,7 +495,7 @@ e2730379f77dad90097a721dcbcf2e2aab586fe72a73059519cf62521a9dc3e7  articles/maps-
 16fc4cfa306871c6b7b52412904cf5473597e87e00602237eb6dc361b90c7e17  articles/maps-&-navigation-map-semantic-fixtures-asset-catalogs-and-ownership-boundaries.html
 182141605ce4e6c096405a02b54fc7604791ddcd7c5cbfba3be5e05e20bdf5d2  articles/maps-&-navigation-mapb-binary-header-records-and-cross-game-rebasing.html
 a7bb33f2c90e21d80855a134629a40cb05bf8cf1ce31e910ca9f3eb493effb54  articles/maps-&-navigation-mapb-mapo-duplicate-placement-pointer-guid-child-closure.html
-16d9b59a3e5710069690d3f763a6bccd662a24ad7a915ff80d722f9e6f448d00  articles/maps-&-navigation-mapo-t50-crashmodel-collapse-graph-explained.html
+52918d374a938bcb0cdcbed8b1d024929066162547c16d459385d7307aeafc2d  articles/maps-&-navigation-mapo-t50-crashmodel-collapse-graph-explained.html
 96444a74b7224f7c73e2ce05b0f136ffdd7b533a47cb29dc04eadc2f8a4f9e7c  articles/maps-&-navigation-native-destructible-havok-static-dynamic-body-profiles.html
 71f95dee7a1a496db33de238c9e3b7f1b1ce7aff01689520953885d5f4e71ee1  articles/maps-&-navigation-native-fmb-tree-config-variants-and-authoring-boundary.html
 d47ba877236fb5d6c72c61f042627669077387055d755f986a66a2f7b7ad2f8e  articles/maps-&-navigation-native-grass-grass-merge-grb-and-map-classes.html
@@ -531,7 +531,7 @@ f643ddade62b0a2c2271d558b1f9595e99d29486bfdff19b5d1fa50400274a69  articles/missi
 3c18083c3d2b6d9c3b900ef9cac2162c309c6be94480c516119099c1fcd3fc0b  articles/missions-&-scripting-edf-4-1-friendly-npc-hybrid-runtime-contract.html
 15131b4c96593f62d30c4cec463d3e6388d7234b7d8ddb8c8e90875f0718f1c5  articles/missions-&-scripting-edf-4-1-m015-shield-bearer-demo-airstrike-boundary.html
 b40b21f7fdf6dc9f46fc0afa1c785598f8d102f0c2d97ee4f94c77e231c74235  articles/missions-&-scripting-edf-4-1-m210-starship-object-action-boundary.html
-7fee9095acb03b3fcd970f4a7e7321ff9723bbd3327f4162e031ad4468fb57eb  articles/missions-&-scripting-edf-4-1-mission-bundles-and-friendly-gameplay-fidelity.html
+7f641ced119e824fe1944704728808a71b655ed2ac086d819359c85ad6c867c5  articles/missions-&-scripting-edf-4-1-mission-bundles-and-friendly-gameplay-fidelity.html
 8904e914cf518b451d20f267708194e2f7f2f7cdf485a2194e633837bffbe666  articles/missions-&-scripting-edf-4-1-raw-bvm-before-scenes-and-compatibility-runtime.html
 283b8df95c621b286285198fc63f1a2ec82a7a4ea65b0434dbb2d4b7fea78ab3  articles/missions-&-scripting-edf4-1-dragonbig401-flame-windows-and-attack-states.html
 0dc4ef501ec8e516167a301f130d9582d073e48e35e3353f3f49729fd760b9ac  articles/missions-&-scripting-edf41-before-bvm-black-screen-ui-order.html
@@ -544,7 +544,7 @@ f624cd566c62f502f09efaa4c42a994ac3625796b5ab359353b63fcd96465946  articles/missi
 584950ecf712b1d9f4f1c714a850a45291502485c3b1d37d7c9c7f3721f74722  articles/missions-&-scripting-enemy-generators-count-semantics-and-controller-pattern.html
 18b50ab102c4e87516860cde5eed8b854e4c7211d3177ad4e05a56579cc3893b  articles/missions-&-scripting-event-registration-scheduling-and-state.html
 af07ab172aca474c744f5cdcfa3b23bef3eb6e4f84224c312896a61e318bf2c2  articles/missions-&-scripting-high-confidence-mission-mappings-added-confirmed-through-r37.html
-909b6b55111ff4f755920ece6710d8cccb02f6decf0a7cc29af1c9dad5d33eac  articles/missions-&-scripting-how-missions-events-and-rmpa-work.html
+c6e429a159dd4bbbc329e8a92538dc03e9e57147f5ce9247ca2e7bbbd52a2dac  articles/missions-&-scripting-how-missions-events-and-rmpa-work.html
 54b622abab2de4edc11e31549657a5a1fb5b7e18231c8d9f1cd6ce5c4d34e999  articles/missions-&-scripting-m001-animation-compatibility-question.html
 525dc039b5d461ec067ff98ec948e06d3162c7dbc9e8a77b794ff0bd23f8db3b  articles/missions-&-scripting-m003-base502-barga-support-object-runtime-root-cause.html
 64aac69a6d81ae76eb44764565fb584421bb846d5dee98115fa642a6a9dc2995  articles/missions-&-scripting-m008-black-screen-compile-root-cause.html
@@ -603,8 +603,9 @@ b0f9270596b0df095880c718f91b4e784bcf3b4774b61811a9d62be62e6ec008  articles/start
 7a052f1b947d66b90d59ba9580869d9f326cfdd2fd527054389d08893455187a  assets/site.css
 7964357f22131589eaae350a4cddb5d67270bc3dac3fa48b87435bdce1adb976  assets/site.js
 be5abf61431624b498bf9b3407ba9981ce303598ec71e6cde9d2955847c540ff  data/catalog.json
-46f9edfeba3c59e49b973817e1ec367e8466c671e30e41cb07a6e77d7534fa3d  data/search-index.json
+5821e60e3226338be708703d5d0399dfd4d8003ae3e982f572ea014627ad8fd3  data/search-index.json
 1ae16359b4de4d6267252eda02073038464f7cbe943920f2891da8de2d8aa455  index.html
 eacd1f2ecde1e8ca0bc48392a9b7658c3a73001d09702ae1af1db58ad1b01f31  materials-used.html
 e9caaf69137ca7d9769c45d311aa85d9ce3de9b63fb5003fe3ff10141b97b312  tools/audit_edf6_whitening.py
 bbfd46fc50e19218df707197becd4430e57d46995ed7f283c37a2ca43ccab4cb  tools/check_static_site.py
+2ee0e494520c448cfcf780898f78e70bbb2d53470842ba1d22efe8090491bdd6  tools/rebuild_article_search_text.py

@@ -1,4 +1,15 @@
-# Beta RC7 — cross-project original NAV and native NPC placement (29 November 2026)
+# Beta RC8 — multi-source technical reconciliation (29 November 2026)
+
+| RC8 check | Status | Recorded scope |
+| --- | --- | --- |
+| Original EDF4.1 mission-route source census | PASS (R166–R178 source audit reconciled) | 147 original BVM/RMPA pairs, 458 route sets, 3,999 waypoints, 6,470 directed links; two not-directly-scripted-reachable bad M995 links. Source event registrations are not runtime firings. |
+| Original EDF6 native collision-filter and compressed key decoder | PASS (source analysis and independent DLL instruction spot-check) | Original SHA-locked EDF.dll checked; R276/R301 32×32 initial matrix and live filter path, R312–R314 shapeKey and bodyID field lineage. Actual M158/M304 first-hit and final body filter OPEN. |
+| Knowledge Hub building rubble class correction | PASS (19 Nov comparative code evidence reconciled) | EDF5 ModelDebris is not building CrashModel; per-game structure part callbacks, break-record widths and rubble life cycles separately labelled. Crosswalk static, not equivalent gameplay behavior. |
+| R340 source-only builder status | PASS (master/source runbook reconciliation) | Latest direct-from-installed-CPK target, 118 inherited + four new isolated tests reported. Real Windows CPK replay and installable 21-mission MissionBundle OPEN. |
+| Knowledge Hub full changed/removed/diff queue | **OPEN** | 1,313 changed IDs, 74 removed anchors and 794 new/relocated crosswalk rows still require semantic article-level review. Counts do not imply equal numbers of missing articles. |
+| Search, links, IDs and release hashes | PASS (local static verification) | 598 HTML, 595 catalog/search IDs, 13,650 local links, 8,242 fragments, zero broken paths/IDs; search rebuilt for six modified articles and hash manifest verified after edits. |
+
+## Historical RC7 verification
 
 | RC7 check | Status | Recorded scope |
 | --- | --- | --- |
