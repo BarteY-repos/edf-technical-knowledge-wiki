@@ -2,6 +2,11 @@
 
 Updated 29 November 2026. This file is an **editorial reconciliation register**, not a runtime qualification ledger. Do not count an assertion as missing merely because a historical archive contains it: the same observation may be incorporated elsewhere in the wiki under a different name, revised by a later checkpoint, or superseded by actual original-file tests.
 
+### Incremental Knowledge Hub verification — batch 01 (29 November)
+
+- `edf6/enemy-attacks.md#attack-hook-identity`, source of 25 November, adds the humanoid callsite `4A203B` to `D7700`; `edf6/enemies.md#humanoid-weapon-fire-3` identifies it inside `4A1D60`. The pre-existing `kh-edf6-enemies.html` already describes the identity call but `kh-edf6-enemy-attacks.html` did not list the address. Reconciled the latter and made the identity-helper interpretation explicit. Evidence: source's static decomp account plus earlier contributor-reported byte read of the callee; no new disassembly, online damage measurement or game test.
+- Scope of this batch: **one source fact, one existing specialist article**, plus this register and the checksum manifest. The search index is not being regenerated for this single new address; its existing article text already indexes the identity helper. Full search-text regeneration is deferred to a later index maintenance batch.
+
 ## Source authorities inspected
 
 | Source and latest known state | Scope | Integration disposition |
