@@ -29,6 +29,10 @@ Updated 29 November 2026. This file is an **editorial reconciliation register**,
 
 - Checked three changed EDF5 MAPB/MAPO source claims (`edf5-mapb-record`, `edf5-mapo-entry`, `edf5-preload-base`) against both 14 and 25 November original files. Their only claim-text edits retarget the EDF6 explanation: `mapb-mapo-layout` → `map-mac-loading-and-collision` for MAPB, and `mapb-mapo-layout` → `mapo-per-record-entry` for the two MAPO/Preload records. Both newer destinations already exist in the EDF6 file-format specialist. Added discoverable links to the EDF5 map-placement appendix, preserving its original source claims and all geometry/layout offsets.
 
+### Incremental Knowledge Hub verification — batch 07 (29 November)
+
+- `edf6/camera.md#ghost-camera-get-projection`: the source's earlier `how` field said the vtable slot was not re-read. In the 25 November source, a reported `fn.py --vt 118D9F0` check lists slot 11 (`+0x58`) across the 12-slot scene-camera family (including `xgs::game::SceneCamera` vtable `1AE1F68`, `CharacterGhostCamera`, `GameCameraBase`, `FreeViewCamera`, `TraceCamera`, `DemoAnimationCamera`, `LODCaptureCamera`, `FieldCaptureCamera`). Updated the existing EDF6 camera specialist to distinguish the shared base projection builder from a ghost-specific override, preserving `118D9F0` arguments and the source-only verification grade. No fresh vtable scan or in-game check.
+
 ## Source authorities inspected
 
 | Source and latest known state | Scope | Integration disposition |
