@@ -93,7 +93,7 @@ All **58** fact IDs below remain present as `#kh-<id>` anchors in their existing
 | EDF6 | [`edf6-tree-lod-route`](articles/kh-edf6-map-lod.html#kh-edf6-tree-lod-route) | unverified | Historical route/question |
 | EDF6 | [`edf6-web-arrow-route`](articles/kh-edf6-webs.html#kh-edf6-web-arrow-route) | unverified | Historical route/question |
 | EDF6 | [`edf6-web-open`](articles/kh-edf6-webs.html#kh-edf6-web-open) | unverified | Historical route/question |
-| EDF6 | [`map-object-layers`](articles/kh-edf6-bullet-collision.html#kh-map-object-layers) | static | Static retained |
+| EDF6 | [`map-object-layers`](articles/kh-edf6-bullet-collision.html#kh-map-object-layers) | static | Later source takes precedence (nonexclusive layers) |
 | EDF6 | [`mapb-mapo-layout`](articles/kh-edf6-file-formats.html#kh-mapb-mapo-layout) | static | Static retained |
 | EDF6 | [`settings-analogues-likely`](articles/kh-edf6-ui.html#kh-settings-analogues-likely) | unverified | Later source takes precedence |
 | EDF6 | [`shield-guard-test`](articles/kh-edf6-weapons.html#kh-shield-guard-test) | static | Static retained |
@@ -107,11 +107,12 @@ Specific precedence checks:
 
 - EDF5 `decal-hard-removal-question` proposed that a manager eviction might only untrack visible decals. The 25 November static deletion-path result in `kh-edf5-decals.html` supersedes that interpretation; visibility effects still require a live capture.
 - EDF6 `settings-analogues-likely` relied on EDF5 class-name analogy. Directly mapped EDF6 settings `Item`, row bounds and five dispatchers in `kh-crosswalk-ui-settings-menus.html` now take precedence; no need to delete the historical anchor.
+- EDF6 `map-object-layers` preserved the static map/building creator callsites but made an exclusive claim about layers 15/16/17/18/20. The newer ktaro `Class-Layer` source (`edf6/bullet-collision.md#class-layer-8-14-15-17-19-22-29`) also assigns layer 17 to `EventAnimationObject`, `EventHelicopter`, `FarEventObject` and `CaveWall`, and layer 15 to `AntHill`. The specialist now removes that unsupported exclusivity while retaining the historical callsite provenance. Class census is not fresh runtime coverage of every constructor.
 - EDF5 `decal-building-chunks` and `dropitem-spawn-no-owner-upstream` are still explicitly bounded questions; a lack of region-removal callers or an owner at one level does not prove final rendered fate or every upstream network path.
 - Archived candidate patch bytes, offsets and hook directions in `*-route` records remain version-specific proposals. The presence of a precise address does not make them safe/tested instructions.
-- EDF6 `mapb-mapo-layout`, `map-object-layers`, `shield-guard-test` and `soldier-action-states` contain detailed static findings; their absence in the latest source must not cause deletion of primary format/physics evidence. Compare any future correction against the R340 original-data/native-stage case and build-specific code, not against an absence-only diff.
+- EDF6 `mapb-mapo-layout`, `shield-guard-test` and `soldier-action-states` contain detailed static findings; their absence in the latest source must not cause deletion of primary format/physics evidence. `map-object-layers` retains its source callsites, but its exclusivity claim is corrected above. Compare any future correction against the R340 original-data/native-stage case and build-specific code, not against an absence-only diff.
 
-**Unclosed gates:** individual original-native confirmation of all 58 historic conclusions, newer replacements beyond the two obvious precedence cases, live retail/runtime validity and permission to redistribute contributor content. This triage preserves provenance and makes the queue searchable; it does not claim those gates are passed.
+**Unclosed gates:** individual original-native confirmation of all 58 historic conclusions, potential further replacements beyond the three documented precedence cases, live retail/runtime validity and permission to redistribute contributor content. This triage preserves provenance and makes the queue searchable; it does not claim those gates are passed.
 
 ## Changed old fact claims — separate priority queue
 

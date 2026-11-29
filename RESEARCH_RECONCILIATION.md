@@ -65,6 +65,10 @@ Updated 29 November 2026. This file is an **editorial reconciliation register**,
 
 - `edf6/havok-runtime.md#motion-properties-library`: the 25 November `how` field now reports that the default motion presets, including the DEBRIS gravity coefficient, were re-read in the decompilation of `DCFA10` and agree with the original static interpretation. The exact preset writes were already represented in the same specialist under `motion-properties-ctor-presets`; linked the older general-library description to that existing detail and updated its evidence classification. No additional formula, native-body test or arbitrary property override is inferred.
 
+### Incremental Knowledge Hub verification — batch 16 (29 November)
+
+- Historical absent ID `edf6/bullet-collision.md#map-object-layers` asserted that layers 15/16/17/18/20 are assigned **only** by map/building creators. The 25 November `class-layer-8-14-15-17-19-22-29` inventory contradicts this exclusivity: layer 17 also covers EventAnimationObject, EventHelicopter, FarEventObject and CaveWall, and AntHill is assigned 15. Corrected the existing old-ID specialist in place, linked the newer class-layer source and marked the historic entry as superseded **only on exclusivity**. Did not delete the original constructor address evidence or claim independent disassembly, exhaustive class coverage, or live body contacts.
+
 ## Source authorities inspected
 
 | Source and latest known state | Scope | Integration disposition |
