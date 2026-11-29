@@ -33,6 +33,10 @@ Updated 29 November 2026. This file is an **editorial reconciliation register**,
 
 - `edf6/camera.md#ghost-camera-get-projection`: the source's earlier `how` field said the vtable slot was not re-read. In the 25 November source, a reported `fn.py --vt 118D9F0` check lists slot 11 (`+0x58`) across the 12-slot scene-camera family (including `xgs::game::SceneCamera` vtable `1AE1F68`, `CharacterGhostCamera`, `GameCameraBase`, `FreeViewCamera`, `TraceCamera`, `DemoAnimationCamera`, `LODCaptureCamera`, `FieldCaptureCamera`). Updated the existing EDF6 camera specialist to distinguish the shared base projection builder from a ghost-specific override, preserving `118D9F0` arguments and the source-only verification grade. No fresh vtable scan or in-game check.
 
+### Incremental Knowledge Hub verification — batch 08 (29 November)
+
+- `edf6/netcode.md#net-world-snapshot-buffer`: old `how` labelled the buffer fields not re-read. The 25 November source now cites a decompilation re-read of `174FC30` (data/capacity/size free and clear), `6B4760`/`6B48A0` (nonzero size gate), generic `58AD0` (byte-buffer reserve, 32 callers) and writer `54160` storing `DSGO` immediate at `5428B`. Updated the existing specialist netcode article to reflect these exact source-reported checks and the generic reserve-helper boundary. No in-game restore, desync, or independent code re-read occurred in this batch.
+
 ## Source authorities inspected
 
 | Source and latest known state | Scope | Integration disposition |
