@@ -57,6 +57,10 @@ Updated 29 November 2026. This file is an **editorial reconciliation register**,
 
 - `edf6/enemies.md#humanoid-ai-weapon-calls`: the older specialist summary still called `cuscall1(308)` an unspecified range-like aggregate and said the three AI calls had not been re-read, while the 25 November source reports a decompilation-mirror re-read. The newly specified result is the **maximum bullet range in meters** among live weapon_ex children (`+0x494`); the newer, already-present `humanoid-ai-weapon-calls-detail` section explains call 304's stored point and call 223's availability logic. Linked and aligned the old summary to that existing detail without duplicating the original code-path analysis or claiming fresh runtime evidence.
 
+### Incremental Knowledge Hub verification — batch 14 (29 November)
+
+- `edf6/enemies.md#weapon-ex-constraint-parts`: the 25 November source now reports re-reading `46C530`, `4A4BA0` and `4A4C80` in a decompilation mirror. The `constraint_parts` name is resolved via `4930C0(humanoid+0x6C0, name)` from the generic humanoid part table and a weak reference is stored at weapon `+0x5B8/+0x5C0`; the enabled gate tests `[part+0xA8] > 0`. Reconciled the existing specialist with the separate weapon-drop source's HP interpretation and its link. The earlier assertion that the lookup precedes SoftBody arm creation is explicitly **not checked** by the newer re-read; no original-binary or in-game test was performed in this batch.
+
 ## Source authorities inspected
 
 | Source and latest known state | Scope | Integration disposition |
