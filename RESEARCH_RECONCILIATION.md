@@ -7,6 +7,11 @@ Updated 29 November 2026. This file is an **editorial reconciliation register**,
 - `edf6/enemy-attacks.md#attack-hook-identity`, source of 25 November, adds the humanoid callsite `4A203B` to `D7700`; `edf6/enemies.md#humanoid-weapon-fire-3` identifies it inside `4A1D60`. The pre-existing `kh-edf6-enemies.html` already describes the identity call but `kh-edf6-enemy-attacks.html` did not list the address. Reconciled the latter and made the identity-helper interpretation explicit. Evidence: source's static decomp account plus earlier contributor-reported byte read of the callee; no new disassembly, online damage measurement or game test.
 - Scope of this batch: **one source fact, one existing specialist article**, plus this register and the checksum manifest. The search index is not being regenerated for this single new address; its existing article text already indexes the identity helper. Full search-text regeneration is deferred to a later index maintenance batch.
 
+### Incremental Knowledge Hub verification — batch 02 (29 November)
+
+- `edf6/netcode.md#net-walk-sync-control` in the 25 November export now explicitly distinguishes the decompiled `77C6D0` dot-product turn condition (`0.7`, approximately 45.6°) from the still-unverified class-specific 90/60/40-frame walking-position-send periods. The only observed ant 90/40 selector described there applies to the NetworkObject pose period (`+0x2011`), not a demonstrated `WalkCharacterSyncControl` schedule. Corrected the specialist netcode article's verification basis and the cross-referenced movement summary; preserved the older raw text as historical source wording. No new local decompilation or 2-PC packet capture.
+- Scope: **one source verification update and one dependent qualification in one existing article**; search-index refresh remains a separately tracked maintenance batch.
+
 ## Source authorities inspected
 
 | Source and latest known state | Scope | Integration disposition |
