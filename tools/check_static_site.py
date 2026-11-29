@@ -64,6 +64,9 @@ def main():
     rc6 = next((entry["text"] for entry in search if entry["id"] == "materials-&-shaders-reconciliation-edf6-shader-pipeline"), "")
     if not all(term in rc6 for term in ("rc6", "57", "26", "0x1130da6", "0x1131233")):
         errors.append("RC6 source and execution terms missing from search index")
+    rc7 = next((entry["text"] for entry in search if entry["id"] == "edf41-edf5-edf6-native-low-high-nav-and-source-clearance"), "")
+    if not all(term in rc7 for term in ("rc7", "hornetcave", "21 face-level components", "8,286/8,294", "npobjectcreateposcollector", "0x1b0b74")):
+        errors.append("RC7 original NAV, native CPU placement and evidence caveats missing from search index")
     print(f"HTML={len(pages)}, catalog={len(catalog)}, search={len(search)}")
     print(f"Local links={links}, fragment links={fragment_links}, errors={len(errors)}")
     for issue in errors[:25]:

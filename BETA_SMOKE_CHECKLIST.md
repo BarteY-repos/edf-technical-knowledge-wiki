@@ -1,4 +1,15 @@
-# Beta RC6 — AO execution and shader DAG verification (29 November 2026)
+# Beta RC7 — cross-project original NAV and native NPC placement (29 November 2026)
+
+| RC7 check | Status | Recorded scope |
+| --- | --- | --- |
+| Original-source cave graph crosswalk | PASS (reconciled R145/R146/R239 reports) | Original MAD 27,440 all-surface triangles in one 3D component; 6,354 upward faces in 21 components; 110-tile/8,294-face neutral HKT output also 21 native face components, unlike one connected section graph. 8,286 unique owners, eight UNQUALIFIED. |
+| Original mission route vs. spawn | PASS (original-source static R169/R172, not gameplay) | M158 10/10 authored waypoints and 18/18 directed links have native-HKT graph coverage; original squad spawn remains 13.9384 m above candidate floor; source-ray ceiling/floor are modelled geometric intersections. |
+| Native EDF6 1011/1012 entry | PASS (static original DLL R277/R278 + independent disassembly spot check) | `0x1B0B74` writes flag 1, `0x1B0B84` calls `0x1D8B40`; 1012 separate adapter; layer-22 two-stage upward/downward world-ray branch. |
+| Native hit selection | PASS (static R305/R306) | `NpObjectCreatePosCollector`, candidate `hit+0x6C & 2`, nearest-scalar selection, sampled shape callback live body ID; flag semantics remain unknown. |
+| Live game spawn/AI path, active filters, NAV C/B and Windows MissionBundle | **OPEN** | No first-hit observation on original M158/M304, no runtime agent position or movement, no retail NPC/online gameplay test; no converted HKT/mission payload published. |
+| Research continuity | PASS (source reconciliation register) | R340 authoritative source-only baseline inspected; Knowledge Hub earlier RC2 integration and historical R6 assertion count treated as inventories, **not missing-fact totals**. |
+
+## Historical RC6 verification
 
 | RC6 check | Status | Recorded scope |
 | --- | --- | --- |

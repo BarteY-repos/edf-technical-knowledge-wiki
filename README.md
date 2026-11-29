@@ -6,7 +6,7 @@ An **unofficial, community-maintained technical reference** for **Earth Defense 
 
 ## What's inside
 
-- **594 directly linked technical articles**, with a searchable catalog and filters by game, topic and evidence type.
+- **595 directly linked technical articles**, with a searchable catalog and filters by game, topic and evidence type.
 - Notes on file formats, runtime structures, memory/register maps, shaders, missions, collision, navigation, scripting and engine behavior.
 - Explicit distinctions between observed behavior, source-based findings, examples and unresolved questions.
 
@@ -15,6 +15,8 @@ This reference is **not affiliated with or endorsed by** the game's developers o
 The [RC5 shader source expansion](articles/materials-&-shaders-reconciliation-edf6-shader-pipeline.html#edf6-shader-source-deep-audit-2026-11-28) inventories 169 named shader records, all 64 map-family entries, Field_Parallax, the AO compute workgroup sizes and the SunMaskTexture evidence boundary.
 
 The [RC6 static CPU/render-path reconstruction](articles/materials-&-shaders-reconciliation-edf6-shader-pipeline.html#edf6-ao-cpu-dispatch-chain) now follows EDF6 screen-space AO through its half-resolution execution, conditional blur loop, final resource alias, <code>t9</code> binding and an executed deferred-combine dispatch. The [full 169-program color-DAG audit](articles/materials-&-shaders-reconciliation-edf6-shader-pipeline.html#edf6-map-whitening-expanded-dag-audit) also identifies the algebraic <code>b+f*(1−b)</code> form in 57 programs, including 26 <code>SND_MAP_*</code> variants. Original shader binaries and third-party add-on archives are not redistributed.
+
+The [RC7 original-cave NAV and native EDF6 friend-spawn evidence](articles/edf41-edf5-edf6-native-low-high-nav-and-source-clearance.html#hornetcave-original-source-to-native-face-components-r145-r146-r239) reconciles the connected full MAD collision with 21 disconnected upward-source/native-HKT face components. Its [separate native CPU trace](articles/edf41-edf5-edf6-native-low-high-nav-and-source-clearance.html#edf6-createfriendsquad-native-layer22-ground-ray-r277-r306) covers scripted 1011/1012 layer-22 upward/downward position rays and the actual hit collector. This is static original-file research, not observed EDF6 NPC pathfinding or a safe-to-install conversion. See [source reconciliation status](RESEARCH_RECONCILIATION.md) for further evidence still awaiting careful article-level integration.
 
 ## Read locally
 
@@ -28,6 +30,6 @@ Then open `http://localhost:8000/`. Opening `index.html` directly as a `file://`
 
 ## Beta status and feedback
 
-The site is an evolving reference, **not** a claim that all EDF engine behavior has been independently verified in-game. See [beta notes](RELEASE_NOTES.md) and the [test checklist](BETA_SMOKE_CHECKLIST.md) for RC6/RC5 evidence, earlier corrections and test limits. The [EDF6 shader reconciliation](articles/materials-&-shaders-reconciliation-edf6-shader-pipeline.html#shader-family-reconciliation-2026-11-28) resolves FieldRender's normal X as **R×A**, not obsolete R×B; separately documents MDB Tree/Field_Basic formulas and [seven AO-related DXBC programs](articles/materials-&-shaders-reconciliation-edf6-shader-pipeline.html#ao-native-compute-resource-inventory). The newer RC6 CPU trace establishes the specific AO→<code>t9</code>→deferred-combine connection without claiming live pixel parity. Corrections and reproducible findings are welcome through [GitHub Issues](https://github.com/BarteY-repos/edf-technical-knowledge-wiki/issues).
+The site is an evolving reference, **not** a claim that all EDF engine behavior has been independently verified in-game. See [beta notes](RELEASE_NOTES.md) and the [test checklist](BETA_SMOKE_CHECKLIST.md) for RC7/RC6/RC5 evidence, earlier corrections and test limits. The [EDF6 shader reconciliation](articles/materials-&-shaders-reconciliation-edf6-shader-pipeline.html#shader-family-reconciliation-2026-11-28) resolves FieldRender's normal X as **R×A**, not obsolete R×B; separately documents MDB Tree/Field_Basic formulas and [seven AO-related DXBC programs](articles/materials-&-shaders-reconciliation-edf6-shader-pipeline.html#ao-native-compute-resource-inventory). The newer RC6 CPU trace establishes the specific AO→<code>t9</code>→deferred-combine connection without claiming live pixel parity. Corrections and reproducible findings are welcome through [GitHub Issues](https://github.com/BarteY-repos/edf-technical-knowledge-wiki/issues).
 
 **License:** No project license has been selected or granted at this time. Please do not assume permission to reuse this repository's content or any credited third-party material.

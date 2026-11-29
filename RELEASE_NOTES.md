@@ -1,6 +1,14 @@
-# EDF Technical Knowledge Wiki — beta RC6 EDF6 AO CPU dataflow and full map shader DAG census
+# EDF Technical Knowledge Wiki — beta RC7 cross-project original NAV and friend-spawn evidence
 
 **Update date:** 29 November 2026. **Target:** public GitHub Pages site on `main`.
+
+## RC7: full original Hornetcave NAV topology and native friend-position ray (29 November 2026)
+
+- Reconciled the original-source EDF4.1→EDF6 MissionPack research master (v3.67, R340, 28 November) against the wiki's November 17 navigation article, without confusing source-generated neutral HKT with retail EDF6 NAV or with a qualified playable patch.
+- Added the R145/R146/R239 source-to-native case for <code>IG_HORNETCAVE01</code>: 27,440 complete original collision triangles form one 3D component, but 6,354 selected upward triangles form 21 components. The generated LOW/HIGH 110-tile/8,294-face HKT outputs likewise have 21 **face-level** components despite one connected **section** graph; 8,286/8,294 exact original face owners are qualified, eight are explicitly unqualified. The fact that authored M146 squad candidate faces lie in different components is already explained by the upward original source subset; no unwarranted claim of a broken serializer.
+- Added the real M158 route-versus-spawn counterexample: 10/10 original waypoints are supported and 18/18 authored route edges have static HKT face routes, but the authored squad spawn is 13.9384 m above the candidate floor. The R172 original-MAD geometry model of a ceiling +1.0147 m and floor −13.9384 m is retained as an **offline geometric observation**, with the **incorrect earlier `sourceY+20` native-ray interpretation explicitly superseded**.
+- The original SHA-pinned EDF6 DLL and the later R277/R278/R305/R306 evidence establish the actual scripted 1011/1012 forced upward branch, layer-22 world ray to +1000 followed by a downward ray to −1000, return Y+0.01 on accepted contact, actual `NpObjectCreatePosCollector` nearest-accepted-hit logic and selected body-ID writeback. Independently rechecked the exact `0x1B0B74` flag writer and subsequent `0x1B0B84 → 0x1D8B40` native call. Flag bit semantics, actual M158/M304 body/first-hit and gameplay NPC position remain **unobserved**.
+- Linked the added findings from the general HKT/NVMD compatibility reference, updated README/search and documented the remaining Library-based integration queue in `RESEARCH_RECONCILIATION.md`. No original retail DLL, derived HKT/NVMD, raw map/mission coordinates, game assets or third-party program archives are included.
 
 ## RC6: AO execution trace and expanded map shader color expression census (29 November 2026)
 
