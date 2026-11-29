@@ -25,6 +25,10 @@ Updated 29 November 2026. This file is an **editorial reconciliation register**,
 
 - Audited the five source fact IDs new to the relocated EDF5/EDF6 camera/post files. All five already have individual canonical anchors: three EDF5 pause-update entries in `kh-edf5-system.html` and one post-chain dispatch each in `kh-edf5-rendering.html` and `kh-edf6-rendering.html`. Recorded the exact mapping in `KH_SOURCE_DELTA_REVIEW.md` instead of duplicating technical paragraphs; no new original-binary check is claimed.
 
+### Incremental Knowledge Hub verification — batch 06 (29 November)
+
+- Checked three changed EDF5 MAPB/MAPO source claims (`edf5-mapb-record`, `edf5-mapo-entry`, `edf5-preload-base`) against both 14 and 25 November original files. Their only claim-text edits retarget the EDF6 explanation: `mapb-mapo-layout` → `map-mac-loading-and-collision` for MAPB, and `mapb-mapo-layout` → `mapo-per-record-entry` for the two MAPO/Preload records. Both newer destinations already exist in the EDF6 file-format specialist. Added discoverable links to the EDF5 map-placement appendix, preserving its original source claims and all geometry/layout offsets.
+
 ## Source authorities inspected
 
 | Source and latest known state | Scope | Integration disposition |
