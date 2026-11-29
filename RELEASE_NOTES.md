@@ -28,6 +28,12 @@
 - Separated transport of lethal hits, local-controller kill counters, TeamManager merit and crate-drop spawning authority. EDF5 host-gated spawn and EDF4.1 owner-gated spawn are backed by different source paths; the EDF6 drop-owner comparison was explicitly absent from this source round.
 - Source attributions and original reference IDs preserved; no private binaries or game assets included. Four existing HTML pages and their search entries changed, with no new article URLs or GitHub Pages action.
 
+### Historical GST/MST correction after crosswalk audit
+
+- Checked <code>crosswalk/save-data.md</code> against the existing KH page and three original generation-specific Knowledge Hub source files. The newer save-data crosswalk was already integrated, but the older generic GST/MST article still contradicted it.
+- Superseded the obsolete claim that EDF4.1, EDF5 and EDF6 share encryption key and IV. Documented the game-specific AES-CTR, file-name derivation, header sizes, CRC family and SteamID64 placement, with the EDF5 internal filename source and game-runtime save-reload caveats retained.
+- Corrected an incompatible legacy count of 2,068 × 12-byte weapon entries to 2,048 for EDF5/EDF6 (0x7CFC–0xDCFC or 0x7D08–0xDD08 = 0x6000 bytes). EDF4.1's older four-byte owned-weapon layout remains separate. This is a contradiction fix, **not** another new 18-row Knowledge Hub import.
+
 ---
 
 ## Previous RC8 public release
