@@ -53,6 +53,10 @@ Updated 29 November 2026. This file is an **editorial reconciliation register**,
 
 - `edf6/netcode.md#net-network-bullet-2` / `#net-copy-ai-no-own-fire`: the 25 November source reports an `fn.py` re-read of the weapon-fire path `690CC0` and its 13 callers (null or remote operator returns at `690CF7`/`690CFD`) and other callers of bullet creator `696FD0` (`690420`, `692540`, `6947E0` as replay paths). Added the code-path evidence to the existing successor and copy-AI sections without reviving the superseded claim that remote copies fire their own AI weapons. The source itself reports no live test; this batch performed no fresh binary disassembly or multiplayer shot-count measurement.
 
+### Incremental Knowledge Hub verification — batch 13 (29 November)
+
+- `edf6/enemies.md#humanoid-ai-weapon-calls`: the older specialist summary still called `cuscall1(308)` an unspecified range-like aggregate and said the three AI calls had not been re-read, while the 25 November source reports a decompilation-mirror re-read. The newly specified result is the **maximum bullet range in meters** among live weapon_ex children (`+0x494`); the newer, already-present `humanoid-ai-weapon-calls-detail` section explains call 304's stored point and call 223's availability logic. Linked and aligned the old summary to that existing detail without duplicating the original code-path analysis or claiming fresh runtime evidence.
+
 ## Source authorities inspected
 
 | Source and latest known state | Scope | Integration disposition |
