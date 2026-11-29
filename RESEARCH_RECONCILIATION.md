@@ -73,6 +73,10 @@ Updated 29 November 2026. This file is an **editorial reconciliation register**,
 
 - Historical absent ID `edf6/file-formats.md#mapb-mapo-layout`: the archived source trace's MAPO 0x1C-byte per-record field `+0x18` was described as a pointer into the header's `+0x58` array. The newer `mapo-per-record-entry` explicitly corrects its target to the header's `+0x10` (int, int, float) array after a source-reported survey of 92 shipped MACs. The corrected fact was already present elsewhere in the specialist but the historical raw trace was not visibly qualified; added a warning and link immediately above the retained raw record. This updates the documented layout precedence only: no fresh native parsing, writer roundtrip or in-game validation.
 
+### Incremental Knowledge Hub verification — batch 18 (29 November)
+
+- Historical EDF5 `camera-final-matrix`: the 14 November description mixed the known slot-3 copy to `+0xA90..+0xAC0` with the conjecture that this was a previous-frame transform. The 25 November source's separately imported `edf5-camera-prev-pose` reports a more exact static read: slot 5 `A0E00` builds a view-projection from the saved pose at `+0x390..+0x3C0` and writes the live transform separately to `+0x3D0..+0x400`. Updated the existing historical record to distinguish these destinations and link the already-imported successor. Slot 3/4 call order and on-screen frame equivalence remain unverified; no live camera capture or new code read.
+
 ## Source authorities inspected
 
 | Source and latest known state | Scope | Integration disposition |
