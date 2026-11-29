@@ -49,6 +49,10 @@ Updated 29 November 2026. This file is an **editorial reconciliation register**,
 
 - `edf6/netcode.md#net-sync-families`: the 25 November source replaces an older blanket "not re-read" method with a reported vtable/RTTI re-read: `7558D0` as slot 1 of `eos::Event_Mission` (`17ED190`), the three `Sync_Mission*` name pointers/stubs (`17EC8A8`/`17EC8C0`/`17EC8D8`; `73F2C0`/`73F2D0`/`73F2E0`) resolving via `73EBD0`/`73ED80`, and the `eos::MissionWait` type/vtable (`17E9960`). Corrected the existing netcode specialist's evidence basis. Protocol numbers 2/3/4 remain the original project's assertion; no fresh local disassembly, packet capture or runtime check.
 
+### Incremental Knowledge Hub verification — batch 12 (29 November)
+
+- `edf6/netcode.md#net-network-bullet-2` / `#net-copy-ai-no-own-fire`: the 25 November source reports an `fn.py` re-read of the weapon-fire path `690CC0` and its 13 callers (null or remote operator returns at `690CF7`/`690CFD`) and other callers of bullet creator `696FD0` (`690420`, `692540`, `6947E0` as replay paths). Added the code-path evidence to the existing successor and copy-AI sections without reviving the superseded claim that remote copies fire their own AI weapons. The source itself reports no live test; this batch performed no fresh binary disassembly or multiplayer shot-count measurement.
+
 ## Source authorities inspected
 
 | Source and latest known state | Scope | Integration disposition |
